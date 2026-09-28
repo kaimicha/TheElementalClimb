@@ -1,7 +1,8 @@
 [
 null,
 {"id":1,"list":[{"code":201,"indent":0,"parameters":[0,3,24,49,8,0]},{"code":0,"indent":0,"parameters":[]}],"name":"GuildHubTeleport","switchId":1,"trigger":0},
-{"id":2,"list":[{"code":0,"indent":0,"parameters":[]}],"name":"","switchId":1,"trigger":0},
-{"id":3,"list":[{"code":0,"indent":0,"parameters":[]}],"name":"","switchId":1,"trigger":0},
-{"id":4,"list":[{"code":0,"indent":0,"parameters":[]}],"name":"","switchId":1,"trigger":0}
+{"id":2,"list":[{"code":122,"indent":0,"parameters":[2,2,0,4,"$gameParty.removeActor($gameVariables.value(2));"]},{"code":0,"indent":0,"parameters":[]}],"name":"PartyControlID1","switchId":1,"trigger":0},
+{"id":3,"list":[{"code":122,"indent":0,"parameters":[3,3,0,4,"$gameParty.removeActor($gameVariables.value(3));"]},{"code":0,"indent":0,"parameters":[]}],"name":"PartyControlID2","switchId":1,"trigger":0},
+{"id":4,"list":[{"code":122,"indent":0,"parameters":[4,4,0,4,"$gameParty.removeActor($gameVariables.value(4));"]},{"code":0,"indent":0,"parameters":[]}],"name":"PartyControlID3","switchId":1,"trigger":0},
+{"id":5,"list":[{"code":122,"indent":0,"parameters":[5,5,0,4,"$gameParty.removeActor($gameVariables.value(5));"]},{"code":0,"indent":0,"parameters":[]}],"name":"PartyControlID4","switchId":1,"trigger":0}
 ]
