@@ -2,10 +2,10 @@
 null,
 {"id":1,"expanded":true,"name":"Town","order":1,"parentId":0,"scrollX":1769.4545454545455,"scrollY":1662.5454545454545},
 {"id":2,"expanded":true,"name":"Fire F1","order":11,"parentId":5,"scrollX":1081.3333333333333,"scrollY":597.3333333333334},
-{"id":3,"expanded":false,"name":"Guild Hall","order":2,"parentId":1,"scrollX":1769.4545454545455,"scrollY":1422.5454545454545},
-{"id":4,"expanded":true,"name":"Tower Choice","order":3,"parentId":1,"scrollX":1769.4545454545455,"scrollY":977.4545454545455},
-{"id":5,"expanded":true,"name":"Pallete","order":4,"parentId":4,"scrollX":1769.4545454545455,"scrollY":1422.5454545454545},
-{"id":6,"expanded":true,"name":"Water F1","order":5,"parentId":5,"scrollX":1769.4545454545455,"scrollY":1634.1818181818182},
+{"id":3,"expanded":false,"name":"Guild Hall","order":2,"parentId":1,"scrollX":1002.5454545454546,"scrollY":949.0909090909091},
+{"id":4,"expanded":true,"name":"Tower Choice","order":3,"parentId":1,"scrollX":1216.5,"scrollY":672},
+{"id":5,"expanded":true,"name":"Pallete","order":4,"parentId":4,"scrollX":1544.3999999999999,"scrollY":1356},
+{"id":6,"expanded":true,"name":"Water F1","order":5,"parentId":5,"scrollX":1770,"scrollY":1633.5},
 {"id":7,"expanded":false,"name":"Wind F1","order":19,"parentId":5,"scrollX":2457,"scrollY":1371},
 {"id":8,"expanded":false,"name":"Earth F1","order":15,"parentId":5,"scrollX":2457,"scrollY":1371},
 {"id":9,"expanded":false,"name":"Dark F1","order":35,"parentId":5,"scrollX":1769.4545454545455,"scrollY":1422.5454545454545},
@@ -36,6 +36,6 @@ null,
 {"id":34,"expanded":true,"name":"Dark F2","order":36,"parentId":9,"scrollX":2457,"scrollY":1371},
 {"id":35,"expanded":true,"name":"Dark F3","order":37,"parentId":34,"scrollX":2457,"scrollY":1371},
 {"id":36,"expanded":true,"name":"Dark F4","order":38,"parentId":35,"scrollX":2457,"scrollY":1371},
-{"id":37,"expanded":true,"name":"Water F1","order":10,"parentId":6,"scrollX":2184,"scrollY":1194.6666666666667},
-{"id":38,"expanded":true,"name":"Water F1","order":9,"parentId":15,"scrollX":1769.4545454545455,"scrollY":1230.5454545454545}
+{"id":37,"expanded":true,"name":"Water F1","order":10,"parentId":6,"scrollX":1216.5,"scrollY":672},
+{"id":38,"expanded":true,"name":"Water F1","order":9,"parentId":15,"scrollX":1216.5,"scrollY":1536}
 ]
